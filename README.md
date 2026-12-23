@@ -12,11 +12,10 @@ You do this once. After that the studio updates itself, also to a version newer 
 
 You need a 64-bit computer with Windows and OpenGL 3.3. OpenRealm Studio is not made by or connected with Garena.
 
-## New in 0.2.0
+## New in 0.3.0
 
-- Free Fire maps: 1v1 headshot arenas, Clash Squad 4v4 and zombie survival, in six looks, with twists. Play them here against rivals or zombies, then build them in Craftland with a step by step guide.
-- Guards can hunt the player from anywhere, and guards with a route walk around walls.
-- The studio updates itself. It looks for a new version when it starts and uses it the next time you open it.
-- Short films: cameras that fly from place to place, at the start of a game or when something happens.
-- The home screen shows which version you have.
-- The map planner has a Craftland button. It connects to Craftland Studio, Garena's editor for Free Fire maps on a PC, and reads which commands it offers. Building maps there comes next.
+- Phone guide: scan a code and see the building steps of a Free Fire map on your phone, one piece at a time, with a picture and the numbers to type. Your ticks are kept.
+- The guide first finds out how your map editor counts, and changes all its numbers to match.
+- Two of the three zombie layouts need about 50 pieces instead of 80, because one half can be copied and turned.
+- Export building guide also writes phone-guide.html, which you can send to a phone.
+- The bar of the map planner fits into small windows.

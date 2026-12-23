@@ -1,17 +1,16 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "engine": "4.7.2",
   "notes": [
-    "Free Fire maps: 1v1 headshot arenas, Clash Squad 4v4 and zombie survival, in six looks, with twists. Play them here against rivals or zombies, then build them in Craftland with a step by step guide.",
-    "Guards can hunt the player from anywhere, and guards with a route walk around walls.",
-    "The studio updates itself. It looks for a new version when it starts and uses it the next time you open it.",
-    "Short films: cameras that fly from place to place, at the start of a game or when something happens.",
-    "The home screen shows which version you have.",
-    "The map planner has a Craftland button. It connects to Craftland Studio, Garena's editor for Free Fire maps on a PC, and reads which commands it offers. Building maps there comes next."
+    "Phone guide: scan a code and see the building steps of a Free Fire map on your phone, one piece at a time, with a picture and the numbers to type. Your ticks are kept.",
+    "The guide first finds out how your map editor counts, and changes all its numbers to match.",
+    "Two of the three zombie layouts need about 50 pieces instead of 80, because one half can be copied and turned.",
+    "Export building guide also writes phone-guide.html, which you can send to a phone.",
+    "The bar of the map planner fits into small windows."
   ],
   "pack": {
-    "size": 6493696,
-    "sha256": "1bf833cc876a2eb576b2a1690da695e63e7387bfc260b5456fac06e764843076"
+    "size": 6546252,
+    "sha256": "57153f2a4a068f4332fe0488a03e0431870314236dad7d46df82a5ab76ec342d"
   },
   "whole": {
     "size": 53379063,
