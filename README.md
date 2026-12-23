@@ -12,14 +12,8 @@ You do this once. After that the studio updates itself, also to a version newer 
 
 You need a 64-bit computer with Windows and OpenGL 3.3. OpenRealm Studio is not made by or connected with Garena.
 
-## New in 0.6.0
+## New in 0.6.1
 
-- Log in with OpenRouter: one button, a yes in your browser, and the assistant works with models that cost nothing. No key to copy. OpenRouter limits how many free requests you can make each day.
-- Use the chat you already have: choose "My own chat" as the connection, copy a text into ChatGPT, Claude, Gemini or any other chat, and paste the answer back. No key is needed, and free accounts work too.
-- FreeLLMAPI is on the list of connections, with its address filled in. Paste its key and save.
-- A pasted answer is checked first, and the studio says what is wrong with it.
-- Almost any API key works now: paste it, and the studio usually sees which service it is for. New on the list with their addresses filled in: Groq, DeepSeek, Mistral, xAI, Moonshot, Cerebras, Together AI and Hugging Face.
-- A key that several services could have given out is never sent to a guessed one. The studio asks you to choose.
-- Google Gemini: the newer keys, which begin with "AQ.", are recognised when you paste them.
-- Google Gemini: large answers are no longer cut off early, because its thinking counts towards the limit.
-- Google Gemini: a wrong key is now called a wrong key.
+- Logging in with OpenRouter no longer ends in "127.0.0.1 refused to connect". A second click on the button, or closing the window, used to stop the login without a word. Now neither does.
+- The page in your browser says whether you are logged in, also after a reload.
+- If your browser can't get back to the studio, copy the address it shows and paste it where the key goes.
