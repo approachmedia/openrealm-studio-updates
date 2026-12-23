@@ -1,16 +1,17 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "engine": "4.7.2",
   "notes": [
-    "Phone guide: scan a code and see the building steps of a Free Fire map on your phone, one piece at a time, with a picture and the numbers to type. Your ticks are kept.",
-    "The guide first finds out how your map editor counts, and changes all its numbers to match.",
-    "Two of the three zombie layouts need about 50 pieces instead of 80, because one half can be copied and turned.",
-    "Export building guide also writes phone-guide.html, which you can send to a phone.",
-    "The bar of the map planner fits into small windows."
+    "Tell me what you want to play: write your idea in the box on the home screen, in English, Hindi or a mix of both. The assistant says what it understood, you change it or say yes, and the game is made.",
+    "It works for 3D games, 2D pixel games and maps for Free Fire. What a ready-made world does not have is built step by step, and you see it before you keep it.",
+    "Without AI the box still finds a fitting world from words it knows.",
+    "The assistant knows more about how people write and what makes a game fun, and answers in your language.",
+    "After a change there is a Play button in the chat, with ideas for what to ask next.",
+    "Connecting is easier: paste your key, and the studio sees which service it is for and suggests a model."
   ],
   "pack": {
-    "size": 6546252,
-    "sha256": "57153f2a4a068f4332fe0488a03e0431870314236dad7d46df82a5ab76ec342d"
+    "size": 6583432,
+    "sha256": "bdc2c67bfe7d9af2fe7ab6d0ef0fba67376522607af1ee4e1d51c6d03bddeb8c"
   },
   "whole": {
     "size": 53379063,
