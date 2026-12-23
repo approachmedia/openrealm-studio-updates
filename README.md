@@ -12,11 +12,9 @@ You do this once. After that the studio updates itself, also to a version newer 
 
 You need a 64-bit computer with Windows and OpenGL 3.3. OpenRealm Studio is not made by or connected with Garena.
 
-## New in 0.6.2
+## New in 0.6.3
 
-- "Make the map bigger" now works. The assistant used to leave you outside the closing ring or under the ground, so you died at once.
-- An unchanged world is made again with more in it. One you changed is spread out, and people, furniture and trees keep their size.
-- Every change by the assistant is tried before you see it. One that would keep you from starting the game is repaired or refused.
-- When a change has a flaw, such as a door without a key, the model gets one more try before you see it.
-- A new world made by the assistant takes the place of the old ground, sky and player start instead of landing on top of them.
-- Play tells you when the player starts under water, outside the ring, beside an enemy, in the dark or without ground below.
+- "Make the map bigger" now works in 2D games too. A level goes on where it ended, with new jumps, enemies and coins, and the flag moves to the new end. A village gets another village beside it, with a quest of its own.
+- What you built yourself stays as it is, and you can ask for more again and again.
+- Changes by the assistant in 2D games are now tried before you see them. If you would start inside the tiles, in the air, on spikes or outside the level, the start is moved to a safe place, or the change is refused.
+- The studio tells you when a coin, key or flag in a side view level can't be reached, not even with a jump.
