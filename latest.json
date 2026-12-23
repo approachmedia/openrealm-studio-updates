@@ -1,14 +1,17 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "engine": "4.7.2",
   "notes": [
-    "Logging in with OpenRouter no longer ends in \"127.0.0.1 refused to connect\". A second click on the button, or closing the window, used to stop the login without a word. Now neither does.",
-    "The page in your browser says whether you are logged in, also after a reload.",
-    "If your browser can't get back to the studio, copy the address it shows and paste it where the key goes."
+    "\"Make the map bigger\" now works. The assistant used to leave you outside the closing ring or under the ground, so you died at once.",
+    "An unchanged world is made again with more in it. One you changed is spread out, and people, furniture and trees keep their size.",
+    "Every change by the assistant is tried before you see it. One that would keep you from starting the game is repaired or refused.",
+    "When a change has a flaw, such as a door without a key, the model gets one more try before you see it.",
+    "A new world made by the assistant takes the place of the old ground, sky and player start instead of landing on top of them.",
+    "Play tells you when the player starts under water, outside the ring, beside an enemy, in the dark or without ground below."
   ],
   "pack": {
-    "size": 6607236,
-    "sha256": "15a33eb76bbc01a063df72bd7747b50fb74f2c19ae78142f02ca000c08483403"
+    "size": 6639844,
+    "sha256": "c9e893b6dce2fcb0203e3032044b57cbde6d1ed9f108003c4ad429bb0bb3aa2c"
   },
   "whole": {
     "size": 53379063,

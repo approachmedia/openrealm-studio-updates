@@ -12,8 +12,11 @@ You do this once. After that the studio updates itself, also to a version newer 
 
 You need a 64-bit computer with Windows and OpenGL 3.3. OpenRealm Studio is not made by or connected with Garena.
 
-## New in 0.6.1
+## New in 0.6.2
 
-- Logging in with OpenRouter no longer ends in "127.0.0.1 refused to connect". A second click on the button, or closing the window, used to stop the login without a word. Now neither does.
-- The page in your browser says whether you are logged in, also after a reload.
-- If your browser can't get back to the studio, copy the address it shows and paste it where the key goes.
+- "Make the map bigger" now works. The assistant used to leave you outside the closing ring or under the ground, so you died at once.
+- An unchanged world is made again with more in it. One you changed is spread out, and people, furniture and trees keep their size.
+- Every change by the assistant is tried before you see it. One that would keep you from starting the game is repaired or refused.
+- When a change has a flaw, such as a door without a key, the model gets one more try before you see it.
+- A new world made by the assistant takes the place of the old ground, sky and player start instead of landing on top of them.
+- Play tells you when the player starts under water, outside the ring, beside an enemy, in the dark or without ground below.
